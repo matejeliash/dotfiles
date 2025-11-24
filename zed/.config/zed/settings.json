@@ -11,11 +11,31 @@
     {
       "host": "192.168.0.111",
       "username": "pi",
+      "args": [],
       "projects": [
         {
-          "paths": ["/home/pi"]
+          "paths": [
+            "/home/pi"
+          ]
+        },
+        {
+          "paths": [
+            "/home/pi/learn_rust"
+          ]
         }
       ]
+    },
+    {
+      "host": "192.168.0.111",
+      "username": "pi",
+      "args": [],
+      "projects": []
+    },
+    {
+      "host": "192.168.0.111",
+      "username": "pi",
+      "args": [],
+      "projects": []
     }
   ],
   "vim_mode": true,

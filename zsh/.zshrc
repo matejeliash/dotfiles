@@ -57,6 +57,11 @@ mkcd() {
   cd "$1"
 }
 
+enable_deep_sleep() {
+    echo "deep" | sudo tee /sys/power/mem_sleep > /dev/null
+    notify-send "Deep sleep mode enabled"
+}
+
 #dv-avc-1080(){
 #    VIDEO_ID="$(yt-dlp -F "$1"  | grep "avc"  | grep "1080p" | cut -d ' ' -f 1)"
 #    echo "$VIDEO_ID"
